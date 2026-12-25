@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "mementoz",
+  "kind": "effect",
+  "style": "delay",
+  "family": "Delay",
+  "tags": ["analog", "bbd", "chorus", "vibrato", "lo-fi", "circuit-bent"],
+  "clap": ["audio-effect", "delay", "chorus", "stereo"],
+  "vst3": "Fx|Delay"
+}

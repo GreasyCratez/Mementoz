@@ -1,0 +1,29 @@
+{
+  "name": "Mementoz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Mmtz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "MEMENTOZ",
+  "knobs": [
+    { "parameter": 6, "label": "Delay" },
+    { "parameter": 3, "label": "Feedbk" },
+    { "parameter": 1, "label": "Blend" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 5, "label": "Depth" },
+    { "parameter": 4, "label": "Cho/Vib" },
+    { "parameter": 2, "label": "Level" }
+  ],
+  "file32": "VST/mementoz-arm32.so",
+  "file64": "VST/mementoz-arm64.so",
+  "description": "A warm analog delay with chorus and vibrato, modelled as the whole box: a sweet input stage, a compander round two bucket-brigade chips, and repeats that get darker and softer every time round.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
